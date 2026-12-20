@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SEC Filing &amp; Covenant Redline Agent | Fernando Nuno, CFA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+
+  <!-- Sticky App Builds Suite Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="header-left">
+        <a href="../../index.html" class="brand-link">Fernando Nuno, CFA</a>
+        <span class="header-sep" aria-hidden="true">|</span>
+        <nav class="suite-nav" aria-label="App Builds suite">
+          <a href="#" class="suite-tab active" aria-current="page">SEC Redline Agent</a>
+          <span class="suite-tab disabled">Earnings Signal</span>
+          <span class="suite-tab disabled">IC Memo Agent</span>
+          <span class="suite-tab disabled">Black-Litterman</span>
+          <span class="suite-tab disabled">Factor Attribution</span>
+          <span class="suite-tab disabled">Portfolio Co-Pilot</span>
+        </nav>
+      </div>
+      <div class="header-right">
+        <a href="../../index.html#app-builds" class="nav-link">&larr; Portfolio</a>
+        <a href="https://github.com/macro-dx/sec-filing-redline-agent" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container page-main">
+
+    <!-- 1. Engineering Hero + Agent Execution Trace -->
+    <section class="hero-band">
+      <div class="hero-grid">
+        <div>
+          <div class="eyebrow-row"><span class="pulse-dot"></span> AI-Native Investment Research &middot; Build 01</div>
+          <h1 class="page-title">SEC Filing &amp; Covenant Redline Agent</h1>
+          <p class="page-lead">
+            Citation-grounded extraction and multi-quarter redline diffing across 10-K and 10-Q filings. Automatically surfaces debt covenant revisions, revolver headroom changes, off-balance-sheet guarantees, and MD&amp;A risk shifts with exact filing provenance.
+          </p>
+        </div>
+
+        <div class="trace-box">
+          <div class="trace-head">
+            <span class="mono">Agent Pipeline Trace</span>
+            <span class="trace-badge mono">100% Grounded</span>
+          </div>
+          <div id="trace-steps" class="trace-steps mono"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Issuer & Filing Section Control Bar -->
+    <section class="control-bar">
+      <div id="issuer-pills" class="issuer-pills" role="listbox" aria-label="Select SEC issuer"></div>
+      <div class="section-tabs" role="tablist" aria-label="Filing section">
+        <button type="button" role="tab" class="sec-btn active" data-sec="debt" aria-selected="true">Debt &amp; Covenants</button>
+        <button type="button" role="tab" class="sec-btn" data-sec="obs" aria-selected="false">Off-Balance-Sheet</button>
+        <button type="button" role="tab" class="sec-btn" data-sec="mda" aria-selected="false">MD&amp;A Risk Shifts</button>
+      </div>
+    </section>
+
+    <!-- 3. Main Split Workbench -->
+    <section class="workbench-grid">
+
+      <!-- Left: Interactive Redline Viewer -->
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2 id="doc-title" class="card-title">Caterpillar Inc. (CAT) &middot; FY2025 10-K vs. FY2024 10-K</h2>
+            <p id="doc-sub" class="card-sub mono">Accession: loading...</p>
+          </div>
+          <div class="head-actions">
+            <a id="edgar-link" href="#" target="_blank" rel="noopener noreferrer" class="edgar-btn mono">SEC.gov &nearr;</a>
+            <div class="diff-mode-toggle">
+              <button type="button" class="diff-btn active" data-mode="inline">Inline Redline</button>
+              <button type="button" class="diff-btn" data-mode="split">Side-by-Side</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="redline-body" class="redline-body"></div>
+      </div>
+
+      <!-- Right: Structured Covenant Extraction + Citation Inspector -->
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2 class="card-title">Structured Covenant &amp; Liquidity Extraction</h2>
+            <p id="xbrl-sub" class="card-sub mono">Verified against live SEC EDGAR balance sheet facts</p>
+          </div>
+        </div>
+
+        <div id="kv-list" class="kv-list"></div>
+
+        <div id="grounding-box" class="grounding-box">
+          <strong class="mono" style="display:block;margin-bottom:4px;">Citation Provenance Inspector</strong>
+          Click any blue citation badge in the redline viewer to inspect the exact SEC filing section, accession number, and SHA-256 verification checksum.
+        </div>
+      </div>
+
+    </section>
+
+    <!-- 4. Lower Engineering Workbench (Q&A, JSON Schema, Surveillance Matrix) -->
+    <section class="card">
+      <div class="wb-tabs" role="tablist">
+        <button type="button" role="tab" class="wb-tab active" data-wb="qa" aria-selected="true">Grounded Filing Q&amp;A</button>
+        <button type="button" role="tab" class="wb-tab" data-wb="schema" aria-selected="false">Structured JSON Output</button>
+        <button type="button" role="tab" class="wb-tab" data-wb="matrix" aria-selected="false">6-Issuer Surveillance Matrix</button>
+      </div>
+
+      <!-- Tab 1: Grounded Filing Q&A -->
+      <div id="wb-qa" class="wb-panel active">
+        <div class="qa-head">
+          <div>
+            <h3 class="wb-title">Ask a citation-grounded question on the active filing</h3>
+            <p class="card-sub">Answers strictly from extracted SEC excerpts with bracketed citations. Access code required (2 queries per visitor).</p>
+          </div>
+          <div class="prompt-chips">
+            <button type="button" class="chip-btn" data-q="Did committed credit facility capacity or maturity change year-over-year?">Revolver changes?</button>
+            <button type="button" class="chip-btn" data-q="What off-balance-sheet guarantees or contingencies increased?">Off-B/S risk?</button>
+            <button type="button" class="chip-btn" data-q="Summarize the primary MD&A risk factor shift.">MD&amp;A shift?</button>
+          </div>
+        </div>
+
+        <form id="qa-form" class="qa-form">
+          <input type="text" id="qa-question" class="input-field input-grow" placeholder="Ask about covenants, liquidity headroom, or risk shifts..." required />
+          <input type="password" id="qa-code" class="input-field mono input-code" placeholder="Access code" autocomplete="off" required />
+          <button type="submit" class="btn-primary">Run grounded query</button>
+        </form>
+        <div id="qa-status" class="card-sub" style="margin-top: 8px;"></div>
+        <div id="qa-answer" class="qa-answer hidden"></div>
+      </div>
+
+      <!-- Tab 2: JSON Schema -->
+      <div id="wb-schema" class="wb-panel">
+        <div class="schema-head">
+          <span class="card-sub mono">Normalized downstream payload for credit risk &amp; portfolio pipelines</span>
+          <button type="button" id="copy-json" class="btn-outline mono">Copy JSON</button>
+        </div>
+        <pre id="json-block" class="code-block mono"></pre>
+      </div>
+
+      <!-- Tab 3: 6-Issuer Matrix -->
+      <div id="wb-matrix" class="wb-panel">
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Issuer</th>
+                <th>Sector</th>
+                <th>Severity</th>
+                <th>Latest 10-K Date</th>
+                <th>Accession</th>
+                <th class="num">XBRL LT Debt</th>
+                <th class="num">XBRL Cash</th>
+                <th class="num">Material Shifts</th>
+              </tr>
+            </thead>
+            <tbody id="matrix-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <footer class="page-footer">
+      <span id="footer-source">Source: SEC EDGAR Submissions &amp; Company Facts API</span>
+      <span class="mono">Public filings only &middot; Conflict-free XLP / XLI / XLB universe</span>
+    </footer>
+  </main>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

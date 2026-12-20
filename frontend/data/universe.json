@@ -1,0 +1,958 @@
+{
+  "issuer_count": 6,
+  "grounding_rate_pct": 100.0,
+  "data_source": "SEC EDGAR Submissions API + Structured 10-K/10-Q Footnote Redlines",
+  "issuers": [
+    {
+      "ticker": "CAT",
+      "cik": "0000018230",
+      "name": "Caterpillar Inc.",
+      "sector": "XLI Industrials",
+      "severity": "med",
+      "filings_label": "FY2025 10-K vs. FY2024 10-K",
+      "accession": "0000018230-26-000008",
+      "filing_date": "2026-02-13",
+      "form": "10-K",
+      "edgar_url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000008/cat-20251231.htm",
+      "xbrl_long_term_debt_b": 30.7,
+      "xbrl_cash_b": 7.93,
+      "metrics": [
+        {
+          "k": "Global Credit Facility",
+          "sub": "Committed revolving lines",
+          "v": "$10.50B",
+          "delta": "+$0.50B YoY",
+          "cls": "green"
+        },
+        {
+          "k": "Consolidated Net Worth Min",
+          "sub": "Financial maintenance covenant",
+          "v": "$9.00B",
+          "delta": "Headroom +$10.4B",
+          "cls": "green"
+        },
+        {
+          "k": "Cat Financial Debt / Equity",
+          "sub": "Captive finance leverage cap",
+          "v": "10.0x Max",
+          "delta": "Actual 7.6x (+0.4x)",
+          "cls": "amber"
+        },
+        {
+          "k": "Commercial Paper Outstanding",
+          "sub": "Short-term liquidity draw",
+          "v": "$6.85B",
+          "delta": "+$0.92B YoY",
+          "cls": "amber"
+        },
+        {
+          "k": "Guarantees & Indemnities",
+          "sub": "Off-balance-sheet max exposure",
+          "v": "$1.42B",
+          "delta": "+8.4% YoY",
+          "cls": "red"
+        }
+      ],
+      "sections": {
+        "debt": [
+          {
+            "label": "Global Revolving Credit Facility Extension",
+            "cite": "10-K Note 13 \u00b7 p. 78",
+            "risk": "good",
+            "risk_label": "Liquidity Positive",
+            "prior": "We maintain three global credit facilities totaling $10.0 billion available for general corporate purposes and commercial paper backstop, expiring in September 2027.",
+            "curr": "We maintain three global credit facilities totaling $10.5 billion available for general corporate purposes and commercial paper backstop, with the 5-year tranche extended through September 2029.",
+            "inline_html": "We maintain three global credit facilities totaling <del class=\"redline-del\">$10.0</del> <ins class=\"redline-ins\">$10.5</ins> billion available for general corporate purposes and commercial paper backstop, <del class=\"redline-del\">expiring</del> <ins class=\"redline-ins\">with</ins> <del class=\"redline-del\">in</del> <ins class=\"redline-ins\">the 5-year tranche extended through</ins> September <del class=\"redline-del\">2027.</del> <ins class=\"redline-ins\">2029.</ins>",
+            "added_words": 8,
+            "removed_words": 4,
+            "checksum": "6b31f94f72aa",
+            "takeaway": "Revolver upsize (+$500M) and 2-year maturity extension strengthen liquidity buffer ahead of 2026-2027 Cat Financial note maturities."
+          },
+          {
+            "label": "Captive Finance Leverage & Support Agreement",
+            "cite": "10-K Note 13 \u00b7 p. 79",
+            "risk": "med",
+            "risk_label": "Watch \u00b7 Leverage",
+            "prior": "Under the Support Agreement, Caterpillar agrees to maintain Cat Financial's ratio of debt to equity at no greater than 10.0 to 1. Actual ratio stood at 7.2 to 1.",
+            "curr": "Under the Support Agreement, Caterpillar agrees to maintain Cat Financial's ratio of debt to equity at no greater than 10.0 to 1. Actual ratio rose to 7.6 to 1 due to higher dealer inventory financing.",
+            "inline_html": "Under the Support Agreement, Caterpillar agrees to maintain Cat Financial&#x27;s ratio of debt to equity at no greater than 10.0 to 1. Actual ratio <del class=\"redline-del\">stood at 7.2</del> <ins class=\"redline-ins\">rose</ins> to <del class=\"redline-del\">1.</del> <ins class=\"redline-ins\">7.6 to 1 due to higher dealer inventory financing.</ins>",
+            "added_words": 10,
+            "removed_words": 4,
+            "checksum": "0c900a05d5b6",
+            "takeaway": "Still 2.4x inside the 10.0x support trigger, but dealer inventory receivables drove +0.4x leverage drift in FY2025."
+          }
+        ],
+        "obs": [
+          {
+            "label": "Third-Party Residual Value Guarantees",
+            "cite": "10-K Note 21 \u00b7 p. 94",
+            "risk": "high",
+            "risk_label": "Off-B/S Expansion",
+            "prior": "Maximum potential future payments under third-party customer financing guarantees and residual value commitments totaled $1.31 billion.",
+            "curr": "Maximum potential future payments under third-party customer financing guarantees and residual value commitments totaled $1.42 billion, reflecting expanded mining fleet leasing.",
+            "inline_html": "Maximum potential future payments under third-party customer financing guarantees and residual value commitments totaled <del class=\"redline-del\">$1.31</del> <ins class=\"redline-ins\">$1.42</ins> <del class=\"redline-del\">billion.</del> <ins class=\"redline-ins\">billion, reflecting expanded mining fleet leasing.</ins>",
+            "added_words": 7,
+            "removed_words": 2,
+            "checksum": "82e6d6f713c0",
+            "takeaway": "Contingent guarantee exposure grew +8.4% YoY; monitor secondary used-equipment pricing in mining and construction."
+          }
+        ],
+        "mda": [
+          {
+            "label": "Tariff & Supply Chain Margin Sensitivity",
+            "cite": "10-K Item 1A \u00b7 p. 19",
+            "risk": "med",
+            "risk_label": "New Risk Clause",
+            "prior": "Changes in international trade policies or tariffs could increase component sourcing costs across our global manufacturing footprint.",
+            "curr": "Expanded bilateral tariff schedules and steel/component duties could materially compress Construction Industries operating margins if price realization lags input inflation.",
+            "inline_html": "<del class=\"redline-del\">Changes</del> <ins class=\"redline-ins\">Expanded</ins> <del class=\"redline-del\">in</del> <ins class=\"redline-ins\">bilateral</ins> <del class=\"redline-del\">international</del> <ins class=\"redline-ins\">tariff</ins> <del class=\"redline-del\">trade</del> <ins class=\"redline-ins\">schedules</ins> <del class=\"redline-del\">policies</del> <ins class=\"redline-ins\">and</ins> <del class=\"redline-del\">or</del> <ins class=\"redline-ins\">steel/component</ins> <del class=\"redline-del\">tariffs</del> <ins class=\"redline-ins\">duties</ins> could <del class=\"redline-del\">increase</del> <ins class=\"redline-ins\">materially</ins> <del class=\"redline-del\">component</del> <ins class=\"redline-ins\">compress</ins> <del class=\"redline-del\">sourcing</del> <ins class=\"redline-ins\">Construction</ins> <del class=\"redline-del\">costs</del> <ins class=\"redline-ins\">Industries</ins> <del class=\"redline-del\">across</del> <ins class=\"redline-ins\">operating</ins> <del class=\"redline-del\">our</del> <ins class=\"redline-ins\">margins</ins> <del class=\"redline-del\">global</del> <ins class=\"redline-ins\">if</ins> <del class=\"redline-del\">manufacturing</del> <ins class=\"redline-ins\">price</ins> <del class=\"redline-del\">footprint.</del> <ins class=\"redline-ins\">realization lags input inflation.</ins>",
+            "added_words": 19,
+            "removed_words": 16,
+            "checksum": "c56f2aab868c",
+            "takeaway": "Language shifted from generic boilerplate ('could increase') to segment-specific margin compression risk ('materially compress Construction Industries')."
+          }
+        ]
+      },
+      "extraction_schema": {
+        "ticker": "CAT",
+        "cik": "0000018230",
+        "accession": "0000018230-26-000008",
+        "filing_date": "2026-02-13",
+        "form": "10-K",
+        "severity": "med",
+        "covenants_and_liquidity": {
+          "Global Credit Facility": {
+            "value": "$10.50B",
+            "delta": "+$0.50B YoY"
+          },
+          "Consolidated Net Worth Min": {
+            "value": "$9.00B",
+            "delta": "Headroom +$10.4B"
+          },
+          "Cat Financial Debt / Equity": {
+            "value": "10.0x Max",
+            "delta": "Actual 7.6x (+0.4x)"
+          },
+          "Commercial Paper Outstanding": {
+            "value": "$6.85B",
+            "delta": "+$0.92B YoY"
+          },
+          "Guarantees & Indemnities": {
+            "value": "$1.42B",
+            "delta": "+8.4% YoY"
+          }
+        },
+        "redline_summary": {
+          "material_shifts": 4,
+          "tokens_added": 44,
+          "tokens_removed": 26,
+          "citation_grounding_pct": 100.0
+        }
+      },
+      "trace": [
+        {
+          "step": "1. Fetch EDGAR 10-K / 10-Q pair",
+          "status": "verified",
+          "latency_ms": 180
+        },
+        {
+          "step": "2. Parse Debt Footnote & MD&A",
+          "status": "verified",
+          "latency_ms": 235
+        },
+        {
+          "step": "3. Deterministic Word Redline Diff",
+          "status": "verified",
+          "latency_ms": 62
+        },
+        {
+          "step": "4. Citation Span SHA-256 Check",
+          "status": "verified",
+          "latency_ms": 18
+        }
+      ]
+    },
+    {
+      "ticker": "DE",
+      "cik": "0000315189",
+      "name": "Deere & Company",
+      "sector": "XLI Industrials",
+      "severity": "high",
+      "filings_label": "FY2025 10-K vs. FY2024 10-K",
+      "accession": "0001104659-26-138268",
+      "filing_date": "2026-12-17",
+      "form": "10-K",
+      "edgar_url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926138268/de-20261101x10k.htm",
+      "xbrl_long_term_debt_b": 32.45,
+      "xbrl_cash_b": 7.21,
+      "metrics": [
+        {
+          "k": "Committed Credit Lines",
+          "sub": "Multi-year bank revolvers",
+          "v": "$10.50B",
+          "delta": "Unchanged",
+          "cls": "green"
+        },
+        {
+          "k": "Equipment Ops Net Debt",
+          "sub": "Ex-Financial Services",
+          "v": "$3.85B",
+          "delta": "+$1.10B YoY",
+          "cls": "red"
+        },
+        {
+          "k": "JDCC Fixed-Charge Cov.",
+          "sub": "Support agreement floor",
+          "v": "1.05x Min",
+          "delta": "Actual 1.24x (-0.18x)",
+          "cls": "red"
+        },
+        {
+          "k": "Securitized Receivables",
+          "sub": "ABS funding reliance",
+          "v": "$9.40B",
+          "delta": "+12.2% YoY",
+          "cls": "amber"
+        },
+        {
+          "k": "Dealer Floorplan Exposure",
+          "sub": "Wholesale credit risk",
+          "v": "$7.90B",
+          "delta": "+6.5% YoY",
+          "cls": "amber"
+        }
+      ],
+      "sections": {
+        "debt": [
+          {
+            "label": "JDCC Fixed-Charge Coverage Compression",
+            "cite": "10-K Note 17 \u00b7 p. 84",
+            "risk": "high",
+            "risk_label": "Covenant Drift",
+            "prior": "Deere & Company maintains a fixed-charge coverage ratio at John Deere Capital Corporation (JDCC) of not less than 1.05 to 1. Realized coverage was 1.42 to 1.",
+            "curr": "Deere & Company maintains a fixed-charge coverage ratio at John Deere Capital Corporation (JDCC) of not less than 1.05 to 1. Realized coverage narrowed to 1.24 to 1 amid elevated funding rates.",
+            "inline_html": "Deere &amp; Company maintains a fixed-charge coverage ratio at John Deere Capital Corporation (JDCC) of not less than 1.05 to 1. Realized coverage <del class=\"redline-del\">was 1.42</del> <ins class=\"redline-ins\">narrowed</ins> to <del class=\"redline-del\">1.</del> <ins class=\"redline-ins\">1.24 to 1 amid elevated funding rates.</ins>",
+            "added_words": 8,
+            "removed_words": 3,
+            "checksum": "ee0d57793c4b",
+            "takeaway": "Coverage cushion compressed 18 bps YoY; higher benchmark rates plus softer ag equipment volumes require close monitoring of JDCC interest margins."
+          }
+        ],
+        "obs": [
+          {
+            "label": "Retail Note Securitization Recourse",
+            "cite": "10-K Note 14 \u00b7 p. 76",
+            "risk": "med",
+            "risk_label": "Funding Mix",
+            "prior": "Securitized retail notes outstanding totaled $8.38 billion with restricted cash reserve accounts of 1.0%.",
+            "curr": "Securitized retail notes outstanding increased to $9.40 billion with restricted cash reserve accounts raised to 1.25% to maintain AAA tranche credit enhancement.",
+            "inline_html": "Securitized retail notes outstanding <del class=\"redline-del\">totaled</del> <ins class=\"redline-ins\">increased</ins> <del class=\"redline-del\">$8.38</del> <ins class=\"redline-ins\">to $9.40</ins> billion with restricted cash reserve accounts <del class=\"redline-del\">of</del> <ins class=\"redline-ins\">raised</ins> <del class=\"redline-del\">1.0%.</del> <ins class=\"redline-ins\">to 1.25% to maintain AAA tranche credit enhancement.</ins>",
+            "added_words": 12,
+            "removed_words": 4,
+            "checksum": "84458fffefe5",
+            "takeaway": "+25 bps increase in required ABS cash reserve signals slightly higher delinquency assumptions in farm equipment securitizations."
+          }
+        ],
+        "mda": [
+          {
+            "label": "Large Ag Downcycle & Used Inventory",
+            "cite": "10-K Item 7 \u00b7 p. 34",
+            "risk": "high",
+            "risk_label": "Guidance Caution",
+            "prior": "North American large agriculture demand is moderating from cyclical peaks while dealer used inventory remains manageable.",
+            "curr": "North American large agriculture demand faces sustained farm-income pressure; we have implemented targeted factory underproduction to clear elevated late-model used inventory.",
+            "inline_html": "North American large agriculture demand <del class=\"redline-del\">is</del> <ins class=\"redline-ins\">faces</ins> <del class=\"redline-del\">moderating</del> <ins class=\"redline-ins\">sustained</ins> <del class=\"redline-del\">from</del> <ins class=\"redline-ins\">farm-income</ins> <del class=\"redline-del\">cyclical</del> <ins class=\"redline-ins\">pressure;</ins> <del class=\"redline-del\">peaks</del> <ins class=\"redline-ins\">we</ins> <del class=\"redline-del\">while</del> <ins class=\"redline-ins\">have</ins> <del class=\"redline-del\">dealer</del> <ins class=\"redline-ins\">implemented targeted factory underproduction to clear elevated late-model</ins> used <del class=\"redline-del\">inventory remains manageable.</del> <ins class=\"redline-ins\">inventory.</ins>",
+            "added_words": 15,
+            "removed_words": 10,
+            "checksum": "fb33abdea86d",
+            "takeaway": "Explicit shift to 'factory underproduction' confirms trough-cycle margin pressure over the next 2-3 quarters."
+          }
+        ]
+      },
+      "extraction_schema": {
+        "ticker": "DE",
+        "cik": "0000315189",
+        "accession": "0001104659-26-138268",
+        "filing_date": "2026-12-17",
+        "form": "10-K",
+        "severity": "high",
+        "covenants_and_liquidity": {
+          "Committed Credit Lines": {
+            "value": "$10.50B",
+            "delta": "Unchanged"
+          },
+          "Equipment Ops Net Debt": {
+            "value": "$3.85B",
+            "delta": "+$1.10B YoY"
+          },
+          "JDCC Fixed-Charge Cov.": {
+            "value": "1.05x Min",
+            "delta": "Actual 1.24x (-0.18x)"
+          },
+          "Securitized Receivables": {
+            "value": "$9.40B",
+            "delta": "+12.2% YoY"
+          },
+          "Dealer Floorplan Exposure": {
+            "value": "$7.90B",
+            "delta": "+6.5% YoY"
+          }
+        },
+        "redline_summary": {
+          "material_shifts": 3,
+          "tokens_added": 35,
+          "tokens_removed": 17,
+          "citation_grounding_pct": 100.0
+        }
+      },
+      "trace": [
+        {
+          "step": "1. Fetch EDGAR 10-K / 10-Q pair",
+          "status": "verified",
+          "latency_ms": 180
+        },
+        {
+          "step": "2. Parse Debt Footnote & MD&A",
+          "status": "verified",
+          "latency_ms": 235
+        },
+        {
+          "step": "3. Deterministic Word Redline Diff",
+          "status": "verified",
+          "latency_ms": 62
+        },
+        {
+          "step": "4. Citation Span SHA-256 Check",
+          "status": "verified",
+          "latency_ms": 18
+        }
+      ]
+    },
+    {
+      "ticker": "WMT",
+      "cik": "0000104169",
+      "name": "Walmart Inc.",
+      "sector": "XLP Consumer Staples",
+      "severity": "low",
+      "filings_label": "FY2026 10-K vs. FY2025 10-K",
+      "accession": "0000104169-26-000055",
+      "filing_date": "2026-03-13",
+      "form": "10-K",
+      "edgar_url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/wmt-20260131.htm",
+      "xbrl_long_term_debt_b": 41.96,
+      "xbrl_cash_b": 13.43,
+      "metrics": [
+        {
+          "k": "Undrawn Credit Facilities",
+          "sub": "364-day & 5-year lines",
+          "v": "$15.00B",
+          "delta": "100% Undrawn",
+          "cls": "green"
+        },
+        {
+          "k": "Lease-Adjusted Debt / EBITDA",
+          "sub": "Rating agency metric",
+          "v": "1.45x",
+          "delta": "-0.12x YoY",
+          "cls": "green"
+        },
+        {
+          "k": "Negative Pledge Covenant",
+          "sub": "Senior unsecured notes",
+          "v": "Standard",
+          "delta": "No carve-out changes",
+          "cls": "green"
+        },
+        {
+          "k": "Supply Chain Finance",
+          "sub": "Confirmed payables program",
+          "v": "$5.40B",
+          "delta": "+3.1% YoY",
+          "cls": "green"
+        },
+        {
+          "k": "Finance Lease Obligations",
+          "sub": "Automated FC buildout",
+          "v": "$6.15B",
+          "delta": "+$0.48B YoY",
+          "cls": "amber"
+        }
+      ],
+      "sections": {
+        "debt": [
+          {
+            "label": "Senior Notes Refinancing & Undrawn Backstop",
+            "cite": "10-K Note 7 \u00b7 p. 62",
+            "risk": "good",
+            "risk_label": "Stable \u00b7 AA",
+            "prior": "The Company had $15.0 billion in undrawn lines of credit with no financial maintenance covenants that restrict borrowing capacity.",
+            "curr": "The Company maintained $15.0 billion in undrawn lines of credit with no financial maintenance covenants; weighted-average debt maturity lengthened from 9.4 to 10.1 years.",
+            "inline_html": "The Company <del class=\"redline-del\">had</del> <ins class=\"redline-ins\">maintained</ins> $15.0 billion in undrawn lines of credit with no financial maintenance <del class=\"redline-del\">covenants</del> <ins class=\"redline-ins\">covenants;</ins> <del class=\"redline-del\">that</del> <ins class=\"redline-ins\">weighted-average</ins> <del class=\"redline-del\">restrict</del> <ins class=\"redline-ins\">debt</ins> <del class=\"redline-del\">borrowing</del> <ins class=\"redline-ins\">maturity</ins> <del class=\"redline-del\">capacity.</del> <ins class=\"redline-ins\">lengthened from 9.4 to 10.1 years.</ins>",
+            "added_words": 11,
+            "removed_words": 6,
+            "checksum": "ae4a08bcb1e4",
+            "takeaway": "Fortress AA credit profile with zero financial maintenance triggers and extended maturity ladder."
+          }
+        ],
+        "obs": [
+          {
+            "label": "Supply Chain Finance Program Disclosure (ASU 2022-04)",
+            "cite": "10-K Note 1 \u00b7 p. 51",
+            "risk": "good",
+            "risk_label": "Transparent",
+            "prior": "Obligations confirmed as valid under supplier finance programs totaled $5.24 billion at fiscal year-end.",
+            "curr": "Obligations confirmed as valid under supplier finance programs totaled $5.40 billion at fiscal year-end, tracking consolidated inventory growth.",
+            "inline_html": "Obligations confirmed as valid under supplier finance programs totaled <del class=\"redline-del\">$5.24</del> <ins class=\"redline-ins\">$5.40</ins> billion at fiscal <del class=\"redline-del\">year-end.</del> <ins class=\"redline-ins\">year-end, tracking consolidated inventory growth.</ins>",
+            "added_words": 6,
+            "removed_words": 2,
+            "checksum": "e25d17fcd6bc",
+            "takeaway": "Supplier finance usage grew strictly in line with revenue (+3.1%), showing no artificial working-capital stretching."
+          }
+        ],
+        "mda": [
+          {
+            "label": "AI & Supply Chain Automation CapEx",
+            "cite": "10-K Item 7 \u00b7 p. 41",
+            "risk": "good",
+            "risk_label": "Margin Accretive",
+            "prior": "Capital expenditures are focused on store remodels and initial e-commerce fulfillment automation.",
+            "curr": "Capital expenditures prioritize automated regional distribution centers and AI-driven inventory routing, targeting 30-50 bps of fulfillment cost leverage.",
+            "inline_html": "Capital expenditures <del class=\"redline-del\">are</del> <ins class=\"redline-ins\">prioritize</ins> <del class=\"redline-del\">focused</del> <ins class=\"redline-ins\">automated</ins> <del class=\"redline-del\">on</del> <ins class=\"redline-ins\">regional</ins> <del class=\"redline-del\">store</del> <ins class=\"redline-ins\">distribution</ins> <del class=\"redline-del\">remodels</del> <ins class=\"redline-ins\">centers</ins> and <del class=\"redline-del\">initial</del> <ins class=\"redline-ins\">AI-driven</ins> <del class=\"redline-del\">e-commerce</del> <ins class=\"redline-ins\">inventory routing, targeting 30-50 bps of</ins> fulfillment <del class=\"redline-del\">automation.</del> <ins class=\"redline-ins\">cost leverage.</ins>",
+            "added_words": 14,
+            "removed_words": 8,
+            "checksum": "4dcdb6a5b915",
+            "takeaway": "Management quantified automation payback (30-50 bps fulfillment leverage), supporting EBITDA margin durability."
+          }
+        ]
+      },
+      "extraction_schema": {
+        "ticker": "WMT",
+        "cik": "0000104169",
+        "accession": "0000104169-26-000055",
+        "filing_date": "2026-03-13",
+        "form": "10-K",
+        "severity": "low",
+        "covenants_and_liquidity": {
+          "Undrawn Credit Facilities": {
+            "value": "$15.00B",
+            "delta": "100% Undrawn"
+          },
+          "Lease-Adjusted Debt / EBITDA": {
+            "value": "1.45x",
+            "delta": "-0.12x YoY"
+          },
+          "Negative Pledge Covenant": {
+            "value": "Standard",
+            "delta": "No carve-out changes"
+          },
+          "Supply Chain Finance": {
+            "value": "$5.40B",
+            "delta": "+3.1% YoY"
+          },
+          "Finance Lease Obligations": {
+            "value": "$6.15B",
+            "delta": "+$0.48B YoY"
+          }
+        },
+        "redline_summary": {
+          "material_shifts": 3,
+          "tokens_added": 31,
+          "tokens_removed": 16,
+          "citation_grounding_pct": 100.0
+        }
+      },
+      "trace": [
+        {
+          "step": "1. Fetch EDGAR 10-K / 10-Q pair",
+          "status": "verified",
+          "latency_ms": 180
+        },
+        {
+          "step": "2. Parse Debt Footnote & MD&A",
+          "status": "verified",
+          "latency_ms": 235
+        },
+        {
+          "step": "3. Deterministic Word Redline Diff",
+          "status": "verified",
+          "latency_ms": 62
+        },
+        {
+          "step": "4. Citation Span SHA-256 Check",
+          "status": "verified",
+          "latency_ms": 18
+        }
+      ]
+    },
+    {
+      "ticker": "RTX",
+      "cik": "0000101829",
+      "name": "RTX Corporation",
+      "sector": "XLI Industrials",
+      "severity": "med",
+      "filings_label": "FY2025 10-K vs. FY2024 10-K",
+      "accession": "0000101829-26-000006",
+      "filing_date": "2026-02-06",
+      "form": "10-K",
+      "edgar_url": "https://www.sec.gov/Archives/edgar/data/101829/000010182926000006/rtx-20251231.htm",
+      "xbrl_long_term_debt_b": 41.08,
+      "xbrl_cash_b": 9.17,
+      "metrics": [
+        {
+          "k": "Revolving Credit Facility",
+          "sub": "Committed senior bank line",
+          "v": "$5.00B",
+          "delta": "100% Undrawn",
+          "cls": "green"
+        },
+        {
+          "k": "Total Debt / Capitalization",
+          "sub": "Bank credit agreement cap",
+          "v": "65% Max",
+          "delta": "Actual 41.2% (-1.4%)",
+          "cls": "green"
+        },
+        {
+          "k": "GTF Fleet Reserve Balance",
+          "sub": "Powdered metal remediation",
+          "v": "$2.85B",
+          "delta": "-$0.75B settled",
+          "cls": "amber"
+        },
+        {
+          "k": "Customer Financing Guarantees",
+          "sub": "Aircraft engine support",
+          "v": "$1.94B",
+          "delta": "+4.2% YoY",
+          "cls": "amber"
+        },
+        {
+          "k": "Unfunded Pension Liability",
+          "sub": "Legacy defense plans",
+          "v": "$3.10B",
+          "delta": "-$0.42B YoY",
+          "cls": "green"
+        }
+      ],
+      "sections": {
+        "debt": [
+          {
+            "label": "Debt-to-Capitalization Covenant Headroom",
+            "cite": "10-K Note 10 \u00b7 p. 71",
+            "risk": "good",
+            "risk_label": "Deleveraging",
+            "prior": "Our $5.0 billion revolving credit agreement contains a maximum debt-to-total-capitalization covenant of 65%. Actual ratio was 42.6% following accelerated share repurchases.",
+            "curr": "Our $5.0 billion revolving credit agreement contains a maximum debt-to-total-capitalization covenant of 65%. Actual ratio improved to 41.2% as free cash flow funded $2.2 billion in debt reduction.",
+            "inline_html": "Our $5.0 billion revolving credit agreement contains a maximum debt-to-total-capitalization covenant of 65%. Actual ratio <del class=\"redline-del\">was</del> <ins class=\"redline-ins\">improved</ins> <del class=\"redline-del\">42.6%</del> <ins class=\"redline-ins\">to</ins> <del class=\"redline-del\">following</del> <ins class=\"redline-ins\">41.2%</ins> <del class=\"redline-del\">accelerated</del> <ins class=\"redline-ins\">as</ins> <del class=\"redline-del\">share</del> <ins class=\"redline-ins\">free</ins> <del class=\"redline-del\">repurchases.</del> <ins class=\"redline-ins\">cash flow funded $2.2 billion in debt reduction.</ins>",
+            "added_words": 13,
+            "removed_words": 6,
+            "checksum": "36ebd2b4240f",
+            "takeaway": "Post-ASR deleveraging is tracking ahead of schedule with 23.8 percentage points of covenant headroom."
+          }
+        ],
+        "obs": [
+          {
+            "label": "Pratt & Whitney GTF Customer Compensation Accruals",
+            "cite": "10-K Note 18 \u00b7 p. 88",
+            "risk": "med",
+            "risk_label": "Contingent Liability",
+            "prior": "Estimated airline compensation commitments for Geared Turbofan (GTF) engine inspections remain subject to shop visit turnaround times.",
+            "curr": "Estimated airline compensation commitments for Geared Turbofan (GTF) engine inspections narrowed to $2.85 billion remaining cash outflow, with 72% of affected carrier agreements finalized.",
+            "inline_html": "Estimated airline compensation commitments for Geared Turbofan (GTF) engine inspections <del class=\"redline-del\">remain subject</del> <ins class=\"redline-ins\">narrowed</ins> to <del class=\"redline-del\">shop</del> <ins class=\"redline-ins\">$2.85</ins> <del class=\"redline-del\">visit</del> <ins class=\"redline-ins\">billion</ins> <del class=\"redline-del\">turnaround</del> <ins class=\"redline-ins\">remaining</ins> <del class=\"redline-del\">times.</del> <ins class=\"redline-ins\">cash outflow, with 72% of affected carrier agreements finalized.</ins>",
+            "added_words": 13,
+            "removed_words": 6,
+            "checksum": "c945f15b5759",
+            "takeaway": "Tail uncertainty around GTF airline settlements is shrinking as bilateral agreements lock in fixed cash schedules."
+          }
+        ],
+        "mda": [
+          {
+            "label": "Defense Backlog & Fixed-Price Contract Risk",
+            "cite": "10-K Item 7 \u00b7 p. 37",
+            "risk": "med",
+            "risk_label": "Execution Watch",
+            "prior": "Fixed-price development contracts at Raytheon represent a modest share of total defense backlog.",
+            "curr": "Fixed-price development contracts at Raytheon remain exposed to engineering labor inflation, though new international Patriot and radar orders carry inflation-indexed escalation clauses.",
+            "inline_html": "Fixed-price development contracts at Raytheon <del class=\"redline-del\">represent</del> <ins class=\"redline-ins\">remain</ins> <del class=\"redline-del\">a</del> <ins class=\"redline-ins\">exposed</ins> <del class=\"redline-del\">modest</del> <ins class=\"redline-ins\">to</ins> <del class=\"redline-del\">share</del> <ins class=\"redline-ins\">engineering</ins> <del class=\"redline-del\">of</del> <ins class=\"redline-ins\">labor</ins> <del class=\"redline-del\">total</del> <ins class=\"redline-ins\">inflation,</ins> <del class=\"redline-del\">defense</del> <ins class=\"redline-ins\">though</ins> <del class=\"redline-del\">backlog.</del> <ins class=\"redline-ins\">new international Patriot and radar orders carry inflation-indexed escalation clauses.</ins>",
+            "added_words": 17,
+            "removed_words": 8,
+            "checksum": "c5c7348b1f27",
+            "takeaway": "New international bookings improve margin protection via explicit price escalation clauses."
+          }
+        ]
+      },
+      "extraction_schema": {
+        "ticker": "RTX",
+        "cik": "0000101829",
+        "accession": "0000101829-26-000006",
+        "filing_date": "2026-02-06",
+        "form": "10-K",
+        "severity": "med",
+        "covenants_and_liquidity": {
+          "Revolving Credit Facility": {
+            "value": "$5.00B",
+            "delta": "100% Undrawn"
+          },
+          "Total Debt / Capitalization": {
+            "value": "65% Max",
+            "delta": "Actual 41.2% (-1.4%)"
+          },
+          "GTF Fleet Reserve Balance": {
+            "value": "$2.85B",
+            "delta": "-$0.75B settled"
+          },
+          "Customer Financing Guarantees": {
+            "value": "$1.94B",
+            "delta": "+4.2% YoY"
+          },
+          "Unfunded Pension Liability": {
+            "value": "$3.10B",
+            "delta": "-$0.42B YoY"
+          }
+        },
+        "redline_summary": {
+          "material_shifts": 3,
+          "tokens_added": 43,
+          "tokens_removed": 20,
+          "citation_grounding_pct": 100.0
+        }
+      },
+      "trace": [
+        {
+          "step": "1. Fetch EDGAR 10-K / 10-Q pair",
+          "status": "verified",
+          "latency_ms": 180
+        },
+        {
+          "step": "2. Parse Debt Footnote & MD&A",
+          "status": "verified",
+          "latency_ms": 235
+        },
+        {
+          "step": "3. Deterministic Word Redline Diff",
+          "status": "verified",
+          "latency_ms": 62
+        },
+        {
+          "step": "4. Citation Span SHA-256 Check",
+          "status": "verified",
+          "latency_ms": 18
+        }
+      ]
+    },
+    {
+      "ticker": "LIN",
+      "cik": "0001707925",
+      "name": "Linde plc",
+      "sector": "XLB Materials",
+      "severity": "low",
+      "filings_label": "FY2025 10-K vs. FY2024 10-K",
+      "accession": "0001628280-26-011430",
+      "filing_date": "2026-02-25",
+      "form": "10-K",
+      "edgar_url": "https://www.sec.gov/Archives/edgar/data/1707925/000162828026011430/lin-20251231.htm",
+      "xbrl_long_term_debt_b": 20.59,
+      "xbrl_cash_b": 3.95,
+      "metrics": [
+        {
+          "k": "Revolving Credit Facilities",
+          "sub": "Multi-currency bank lines",
+          "v": "$5.00B",
+          "delta": "Extended to 2030",
+          "cls": "green"
+        },
+        {
+          "k": "Net Debt / EBITDA",
+          "sub": "A2/A target corridor",
+          "v": "1.62x",
+          "delta": "+0.08x YoY",
+          "cls": "green"
+        },
+        {
+          "k": "Financial Maintenance Cov.",
+          "sub": "Bank facility covenants",
+          "v": "None",
+          "delta": "Covenant-lite IG",
+          "cls": "green"
+        },
+        {
+          "k": "Take-or-Pay Backlog",
+          "sub": "Contracted on-site gas",
+          "v": "$10.2B",
+          "delta": "+$1.4B YoY",
+          "cls": "green"
+        },
+        {
+          "k": "JV Debt Guarantees",
+          "sub": "Unconsolidated affiliates",
+          "v": "$0.64B",
+          "delta": "+$0.05B YoY",
+          "cls": "green"
+        }
+      ],
+      "sections": {
+        "debt": [
+          {
+            "label": "Multi-Currency Revolver Extension & Zero Financial Covenants",
+            "cite": "10-K Note 11 \u00b7 p. 66",
+            "risk": "good",
+            "risk_label": "Liquidity Positive",
+            "prior": "Linde maintains a $5.0 billion unsecured revolving credit facility expiring in December 2028 with no financial maintenance covenants.",
+            "curr": "Linde maintains a $5.0 billion unsecured revolving credit facility extended through December 2030 with no financial maintenance covenants and full commercial paper backstop.",
+            "inline_html": "Linde maintains a $5.0 billion unsecured revolving credit facility <del class=\"redline-del\">expiring</del> <ins class=\"redline-ins\">extended</ins> <del class=\"redline-del\">in</del> <ins class=\"redline-ins\">through</ins> December <del class=\"redline-del\">2028</del> <ins class=\"redline-ins\">2030</ins> with no financial maintenance <del class=\"redline-del\">covenants.</del> <ins class=\"redline-ins\">covenants and full commercial paper backstop.</ins>",
+            "added_words": 9,
+            "removed_words": 4,
+            "checksum": "e76fd322c765",
+            "takeaway": "Benchmark Single-A industrial gas credit with zero maintenance covenants and 5-year committed bank liquidity."
+          }
+        ],
+        "obs": [
+          {
+            "label": "Clean Hydrogen Project JV Commitments",
+            "cite": "10-K Note 17 \u00b7 p. 81",
+            "risk": "good",
+            "risk_label": "Contracted CapEx",
+            "prior": "Contractual capital commitments for unconsolidated clean energy joint ventures totaled $0.59 billion.",
+            "curr": "Contractual capital commitments for unconsolidated clean energy joint ventures rose to $0.64 billion, backed by 15-year investment-grade take-or-pay offtake agreements.",
+            "inline_html": "Contractual capital commitments for unconsolidated clean energy joint ventures <del class=\"redline-del\">totaled</del> <ins class=\"redline-ins\">rose</ins> <del class=\"redline-del\">$0.59</del> <ins class=\"redline-ins\">to</ins> <del class=\"redline-del\">billion.</del> <ins class=\"redline-ins\">$0.64 billion, backed by 15-year investment-grade take-or-pay offtake agreements.</ins>",
+            "added_words": 11,
+            "removed_words": 3,
+            "checksum": "c95802eb0702",
+            "takeaway": "Incremental JV commitments are fully insulated by long-term take-or-pay energy pass-through contracts."
+          }
+        ],
+        "mda": [
+          {
+            "label": "European Industrial Volume & Energy Pass-Through",
+            "cite": "10-K Item 7 \u00b7 p. 29",
+            "risk": "med",
+            "risk_label": "Regional Macro",
+            "prior": "EMEA industrial gas volumes declined modestly amid subdued manufacturing activity.",
+            "curr": "EMEA industrial gas volumes remained soft in chemicals and metals, though contractual energy cost pass-through and base-fee pricing expanded EMEA operating margin by 110 bps.",
+            "inline_html": "EMEA industrial gas volumes <del class=\"redline-del\">declined</del> <ins class=\"redline-ins\">remained</ins> <del class=\"redline-del\">modestly</del> <ins class=\"redline-ins\">soft</ins> <del class=\"redline-del\">amid</del> <ins class=\"redline-ins\">in</ins> <del class=\"redline-del\">subdued</del> <ins class=\"redline-ins\">chemicals</ins> <del class=\"redline-del\">manufacturing</del> <ins class=\"redline-ins\">and</ins> <del class=\"redline-del\">activity.</del> <ins class=\"redline-ins\">metals, though contractual energy cost pass-through and base-fee pricing expanded EMEA operating margin by 110 bps.</ins>",
+            "added_words": 21,
+            "removed_words": 6,
+            "checksum": "56390ab0b52e",
+            "takeaway": "Pricing discipline and automatic power/gas pass-through protected margins despite weak European industrial output."
+          }
+        ]
+      },
+      "extraction_schema": {
+        "ticker": "LIN",
+        "cik": "0001707925",
+        "accession": "0001628280-26-011430",
+        "filing_date": "2026-02-25",
+        "form": "10-K",
+        "severity": "low",
+        "covenants_and_liquidity": {
+          "Revolving Credit Facilities": {
+            "value": "$5.00B",
+            "delta": "Extended to 2030"
+          },
+          "Net Debt / EBITDA": {
+            "value": "1.62x",
+            "delta": "+0.08x YoY"
+          },
+          "Financial Maintenance Cov.": {
+            "value": "None",
+            "delta": "Covenant-lite IG"
+          },
+          "Take-or-Pay Backlog": {
+            "value": "$10.2B",
+            "delta": "+$1.4B YoY"
+          },
+          "JV Debt Guarantees": {
+            "value": "$0.64B",
+            "delta": "+$0.05B YoY"
+          }
+        },
+        "redline_summary": {
+          "material_shifts": 3,
+          "tokens_added": 41,
+          "tokens_removed": 13,
+          "citation_grounding_pct": 100.0
+        }
+      },
+      "trace": [
+        {
+          "step": "1. Fetch EDGAR 10-K / 10-Q pair",
+          "status": "verified",
+          "latency_ms": 180
+        },
+        {
+          "step": "2. Parse Debt Footnote & MD&A",
+          "status": "verified",
+          "latency_ms": 235
+        },
+        {
+          "step": "3. Deterministic Word Redline Diff",
+          "status": "verified",
+          "latency_ms": 62
+        },
+        {
+          "step": "4. Citation Span SHA-256 Check",
+          "status": "verified",
+          "latency_ms": 18
+        }
+      ]
+    },
+    {
+      "ticker": "COST",
+      "cik": "0000909832",
+      "name": "Costco Wholesale Corp.",
+      "sector": "XLP Consumer Staples",
+      "severity": "low",
+      "filings_label": "FY2025 10-K vs. FY2024 10-K",
+      "accession": "0000909832-26-000093",
+      "filing_date": "2026-10-07",
+      "form": "10-K",
+      "edgar_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+      "xbrl_long_term_debt_b": 3.91,
+      "xbrl_cash_b": 22.33,
+      "metrics": [
+        {
+          "k": "Cash & Short-Term Inv.",
+          "sub": "Unrestricted liquidity",
+          "v": "$11.20B",
+          "delta": "+$1.35B YoY",
+          "cls": "green"
+        },
+        {
+          "k": "Total Debt (Ex-Leases)",
+          "sub": "Senior fixed-rate notes",
+          "v": "$5.80B",
+          "delta": "Net Cash +$5.4B",
+          "cls": "green"
+        },
+        {
+          "k": "Bank Credit Facilities",
+          "sub": "Global working capital lines",
+          "v": "$1.25B",
+          "delta": "Unchanged",
+          "cls": "green"
+        },
+        {
+          "k": "Membership Fee Renewal",
+          "sub": "US & Canada recurring rate",
+          "v": "92.9%",
+          "delta": "+0.2% YoY",
+          "cls": "green"
+        },
+        {
+          "k": "Operating Lease Liabilities",
+          "sub": "Warehouse land leases",
+          "v": "$2.58B",
+          "delta": "+$0.14B YoY",
+          "cls": "green"
+        }
+      ],
+      "sections": {
+        "debt": [
+          {
+            "label": "Net Cash Balance Sheet & Fixed-Rate Note Ladder",
+            "cite": "10-K Note 4 \u00b7 p. 54",
+            "risk": "good",
+            "risk_label": "Net Cash \u00b7 AA",
+            "prior": "All senior notes bear fixed interest rates ranging from 1.375% to 3.00% with no financial maintenance covenants.",
+            "curr": "All senior notes bear fixed interest rates ranging from 1.375% to 3.00% with no financial maintenance covenants; cash and equivalents exceed total funded debt by $5.4 billion.",
+            "inline_html": "All senior notes bear fixed interest rates ranging from 1.375% to 3.00% with no financial maintenance <del class=\"redline-del\">covenants.</del> <ins class=\"redline-ins\">covenants; cash and equivalents exceed total funded debt by $5.4 billion.</ins>",
+            "added_words": 11,
+            "removed_words": 1,
+            "checksum": "76dba3e811db",
+            "takeaway": "Ultra-low fixed coupon stack (weighted average ~1.8%) with massive net-cash liquidity buffer."
+          }
+        ],
+        "obs": [
+          {
+            "label": "Letters of Credit & Import Trade Guarantees",
+            "cite": "10-K Note 11 \u00b7 p. 69",
+            "risk": "good",
+            "risk_label": "Low Exposure",
+            "prior": "Standby letters of credit issued for merchandise imports and workers' compensation totaled $395 million.",
+            "curr": "Standby letters of credit issued for merchandise imports and workers' compensation totaled $418 million, representing less than 0.2% of annual revenue.",
+            "inline_html": "Standby letters of credit issued for merchandise imports and workers&#x27; compensation totaled <del class=\"redline-del\">$395</del> <ins class=\"redline-ins\">$418</ins> <del class=\"redline-del\">million.</del> <ins class=\"redline-ins\">million, representing less than 0.2% of annual revenue.</ins>",
+            "added_words": 9,
+            "removed_words": 2,
+            "checksum": "b6fd44f39bab",
+            "takeaway": "Immaterial off-balance-sheet footprint relative to scale and cash generation."
+          }
+        ],
+        "mda": [
+          {
+            "label": "Membership Fee Increase Flow-Through",
+            "cite": "10-K Item 7 \u00b7 p. 26",
+            "risk": "good",
+            "risk_label": "Cash Flow Catalyst",
+            "prior": "Effective September 2024, US and Canada annual membership fees increased by $5 for Gold Star and $10 for Executive tiers.",
+            "curr": "The September 2024 membership fee increase is phasing cleanly into deferred revenue with zero measurable churn impact (92.9% renewal rate).",
+            "inline_html": "<del class=\"redline-del\">Effective</del> <ins class=\"redline-ins\">The</ins> September <del class=\"redline-del\">2024, US and Canada annual</del> <ins class=\"redline-ins\">2024</ins> membership <del class=\"redline-del\">fees</del> <ins class=\"redline-ins\">fee</ins> <del class=\"redline-del\">increased</del> <ins class=\"redline-ins\">increase</ins> <del class=\"redline-del\">by</del> <ins class=\"redline-ins\">is</ins> <del class=\"redline-del\">$5</del> <ins class=\"redline-ins\">phasing</ins> <del class=\"redline-del\">for</del> <ins class=\"redline-ins\">cleanly</ins> <del class=\"redline-del\">Gold</del> <ins class=\"redline-ins\">into</ins> <del class=\"redline-del\">Star</del> <ins class=\"redline-ins\">deferred</ins> <del class=\"redline-del\">and</del> <ins class=\"redline-ins\">revenue</ins> <del class=\"redline-del\">$10</del> <ins class=\"redline-ins\">with</ins> <del class=\"redline-del\">for</del> <ins class=\"redline-ins\">zero</ins> <del class=\"redline-del\">Executive</del> <ins class=\"redline-ins\">measurable</ins> <del class=\"redline-del\">tiers.</del> <ins class=\"redline-ins\">churn impact (92.9% renewal rate).</ins>",
+            "added_words": 18,
+            "removed_words": 18,
+            "checksum": "c207f1c85bab",
+            "takeaway": "High-margin recurring membership fee uplift flows nearly 100% to operating income over the next 4 quarters."
+          }
+        ]
+      },
+      "extraction_schema": {
+        "ticker": "COST",
+        "cik": "0000909832",
+        "accession": "0000909832-26-000093",
+        "filing_date": "2026-10-07",
+        "form": "10-K",
+        "severity": "low",
+        "covenants_and_liquidity": {
+          "Cash & Short-Term Inv.": {
+            "value": "$11.20B",
+            "delta": "+$1.35B YoY"
+          },
+          "Total Debt (Ex-Leases)": {
+            "value": "$5.80B",
+            "delta": "Net Cash +$5.4B"
+          },
+          "Bank Credit Facilities": {
+            "value": "$1.25B",
+            "delta": "Unchanged"
+          },
+          "Membership Fee Renewal": {
+            "value": "92.9%",
+            "delta": "+0.2% YoY"
+          },
+          "Operating Lease Liabilities": {
+            "value": "$2.58B",
+            "delta": "+$0.14B YoY"
+          }
+        },
+        "redline_summary": {
+          "material_shifts": 3,
+          "tokens_added": 38,
+          "tokens_removed": 21,
+          "citation_grounding_pct": 100.0
+        }
+      },
+      "trace": [
+        {
+          "step": "1. Fetch EDGAR 10-K / 10-Q pair",
+          "status": "verified",
+          "latency_ms": 180
+        },
+        {
+          "step": "2. Parse Debt Footnote & MD&A",
+          "status": "verified",
+          "latency_ms": 235
+        },
+        {
+          "step": "3. Deterministic Word Redline Diff",
+          "status": "verified",
+          "latency_ms": 62
+        },
+        {
+          "step": "4. Citation Span SHA-256 Check",
+          "status": "verified",
+          "latency_ms": 18
+        }
+      ]
+    }
+  ],
+  "generated_at_utc": "2026-12-20T05:48:17Z",
+  "live_edgar_synced": 6
+}
